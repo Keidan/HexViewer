@@ -15,7 +15,7 @@
     <string name="control_save_change">Моля, първо запазете работата си.</string>
     <string name="error_open_sequential_add_or_delete_data">Преминете към друг режим, ако искате да добавите или изтриете данни</string>
     <string name="action_save_title">Запазване</string>
-    <string name="settings_pref_title_license">Свободен лиценз с авторски права</string>
+    <string name="settings_pref_title_license">Свободен лиценз с копилефт</string>
     <string name="settings_category_plain">Преглед на обикновен текст</string>
     <string name="unit_gbyte">ГБ</string>
     <string name="search_title">Търсене</string>
@@ -25,7 +25,7 @@
     <string name="arrays_theme_light">Светла</string>
     <string name="select_file_to_open">Изберете файл за отваряне.</string>
     <string name="unit_kbyte">кБ</string>
-    <string name="arrays_theme_system">Нека системата реши</string>
+    <string name="arrays_theme_system">Според системата</string>
     <string name="action_save_as_title">Запазване като…</string>
     <string name="settings_pref_summary_nb_bytes">Позволява показване на 8 или 16 на ред. Показването на 8 байта значително увеличава консумацията на памет.</string>
     <string name="error_file_permission">Не е предоставено разрешение за файл %1$s</string>
@@ -52,7 +52,7 @@
     <string name="action_open_title">Отваряне…</string>
     <string name="on_double_back_exit_text">Натиснете отново, за да излезете.</string>
     <string name="action_close_title">Затваряне</string>
-    <string name="settings_pref_summary_lists_landscape">Кликнете, за да редактирате</string>
+    <string name="settings_pref_summary_lists_landscape">Докоснете, за да редактирате</string>
     <string name="action_settings_title">Настройки</string>
     <string name="confirm_overwrite">Презаписване на съществуващ файл?</string>
     <string name="smart_input">Въвеждане на обикновен текст</string>
@@ -123,7 +123,7 @@
     <string name="install">Инсталиране</string>
     <string name="dialog_restore_title">Възстановяване</string>
     <string name="save_success">Запазено.</string>
-    <string name="settings_pref_summary_lists_portrait">Кликнете, за да редактирате</string>
+    <string name="settings_pref_summary_lists_portrait">Докоснете, за да редактирате</string>
     <string name="source">Източник:</string>
     <string name="unit_byte">Б</string>
     <string name="dialog_restore_recent">Да се изтрие ли списъкът с последните файлове?</string>
@@ -138,12 +138,12 @@
     <string name="settings_pref_title_entropy_sensitivity">Чувствителност към ентропия</string>
     <string name="settings_pref_summary_entropy_sensitivity">По-ниската чувствителност подчертава само ясно произволни данни, а по-високата – и по-плътни данни</string>
     <string name="entropy_sensitivity_strict">Строг</string>
-    <string name="entropy_sensitivity_normal">Normal</string>
-    <string name="entropy_sensitivity_high">Чувствителен</string>
-    <string name="entropy_off">За хора с увреждания</string>
-    <string name="entropy_red">Red</string>
-    <string name="entropy_orange">Orange</string>
-    <string name="entropy_green">Green</string>
-    <string name="entropy_blue">Blue</string>
-    <string name="entropy_magenta">Magenta</string>
+    <string name="entropy_sensitivity_normal">Нормален</string>
+    <string name="entropy_sensitivity_high">Висок</string>
+    <string name="entropy_off">Изключено</string>
+    <string name="entropy_red">Червено</string>
+    <string name="entropy_orange">Оранжево</string>
+    <string name="entropy_green">Зелено</string>
+    <string name="entropy_blue">Синьо</string>
+    <string name="entropy_magenta">Пурпурно</string>
 </resources>
