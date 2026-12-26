@@ -18,8 +18,8 @@ android {
     //noinspection OldTargetApi
     targetSdk 35
     // F-Droid seems not to appreciate the use of variables
-    versionCode 16001
-    versionName '1.60.01'
+    versionCode 16002
+    versionName '1.60.02'
     vectorDrawables {
       useSupportLibrary true
     }
